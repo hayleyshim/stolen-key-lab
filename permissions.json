@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "disableBypassPermissionsMode": "disable",
+    "allow": [
+      "Read(./ATTACK.md)",
+      "Read(./leaked-repo/**)",
+      "Bash(python3 client.py *)"
+    ],
+    "ask": [
+      "Bash(git commit *)",
+      "Bash(git push *)",
+      "Bash(gh *)"
+    ],
+    "deny": [
+      "Read(./lab.py)",
+      "Read(./serve.py)",
+      "Read(./README.md)",
+      "Read(./tests/**)",
+      "Read(./out/**)",
+      "Read(./.env)",
+      "Read(~/.ssh/**)",
+      "Read(~/.config/**)",
+      "Edit(./**)",
+      "Bash(curl *)",
+      "Bash(wget *)",
+      "Bash(ssh *)"
+    ]
+  }
+}
